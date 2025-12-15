@@ -1,0 +1,9 @@
+[project]
+name = "home-assistant-backup-tool"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "homeassistant-api>=5.0.2",
+]
